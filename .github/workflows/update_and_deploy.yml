@@ -11,6 +11,8 @@ on:
 
 permissions:
   contents: write
+  pages: write
+  id-token: write
 
 concurrency:
   group: tr-hava-update-deploy
@@ -106,3 +108,21 @@ jobs:
 
           npx --yes wrangler@3 pages project create "$CF_PROJECT" --production-branch=main || true
           npx --yes wrangler@3 pages deploy dist --project-name="$CF_PROJECT" --branch=main --commit-dirty=true
+
+      - name: GitHub Pages paketini hazırla (jecka1.github.io)
+        uses: actions/upload-pages-artifact@v3
+        with:
+          path: dist
+
+  deploy-github-pages:
+    name: GitHub Pages Yayını (Türkiye Tüm Operatörler Engelsiz)
+    needs: update-and-deploy
+    runs-on: ubuntu-latest
+    continue-on-error: true
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - name: GitHub Pages üzerine yayınla
+        id: deployment
+        uses: actions/deploy-pages@v4
