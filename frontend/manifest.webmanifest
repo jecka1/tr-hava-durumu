@@ -1,0 +1,26 @@
+{
+  "name": "Türkiye Hava Durumu",
+  "short_name": "Hava Durumu",
+  "description": "Türkiye'nin 81 il ve 973 ilçesi için yüksek doğruluklu, sade hava durumu uygulaması.",
+  "lang": "tr",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait-primary",
+  "background_color": "#0f172a",
+  "theme_color": "#1e3a5f",
+  "icons": [
+    {
+      "src": "./assets/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "./assets/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ]
+}

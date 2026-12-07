@@ -1,0 +1,1090 @@
+{
+  "17020": {
+    "wmo_id": "17020",
+    "name": "BARTIN",
+    "icao": "",
+    "lat": 41.633,
+    "lon": 32.333,
+    "elev_m": 33.0
+  },
+  "17022": {
+    "wmo_id": "17022",
+    "name": "ZONGULDAK / CAYCUMA",
+    "icao": "LTAS",
+    "lat": 41.505,
+    "lon": 32.088,
+    "elev_m": 13.0
+  },
+  "17024": {
+    "wmo_id": "17024",
+    "name": "INEBOLU",
+    "icao": "",
+    "lat": 41.983,
+    "lon": 33.783,
+    "elev_m": 64.0
+  },
+  "17026": {
+    "wmo_id": "17026",
+    "name": "SINOP",
+    "icao": "",
+    "lat": 42.033,
+    "lon": 35.167,
+    "elev_m": 32.0
+  },
+  "17029": {
+    "wmo_id": "17029",
+    "name": "SAMSUN\\MEYDAN",
+    "icao": "LTAQ",
+    "lat": 41.283,
+    "lon": 36.333,
+    "elev_m": 168.0
+  },
+  "17030": {
+    "wmo_id": "17030",
+    "name": "SAMSUN",
+    "icao": "",
+    "lat": 41.283,
+    "lon": 36.3,
+    "elev_m": 4.0
+  },
+  "17031": {
+    "wmo_id": "17031",
+    "name": "CARSAMBA",
+    "icao": "LTFH",
+    "lat": 41.254,
+    "lon": 36.567,
+    "elev_m": 5.5
+  },
+  "17033": {
+    "wmo_id": "17033",
+    "name": "ORDU",
+    "icao": "",
+    "lat": 40.983,
+    "lon": 37.9,
+    "elev_m": 4.0
+  },
+  "17034": {
+    "wmo_id": "17034",
+    "name": "GIRESUN",
+    "icao": "",
+    "lat": 40.917,
+    "lon": 38.383,
+    "elev_m": 37.0
+  },
+  "17038": {
+    "wmo_id": "17038",
+    "name": "TRABZON",
+    "icao": "LTCG",
+    "lat": 40.995,
+    "lon": 39.79,
+    "elev_m": 31.7
+  },
+  "17040": {
+    "wmo_id": "17040",
+    "name": "RIZE",
+    "icao": "",
+    "lat": 41.033,
+    "lon": 40.517,
+    "elev_m": 9.0
+  },
+  "17042": {
+    "wmo_id": "17042",
+    "name": "HOPA",
+    "icao": "",
+    "lat": 41.4,
+    "lon": 41.433,
+    "elev_m": 33.0
+  },
+  "17045": {
+    "wmo_id": "17045",
+    "name": "ARTVIN",
+    "icao": "",
+    "lat": 41.183,
+    "lon": 41.817,
+    "elev_m": 628.0
+  },
+  "17046": {
+    "wmo_id": "17046",
+    "name": "ARDAHAN",
+    "icao": "",
+    "lat": 41.117,
+    "lon": 42.717,
+    "elev_m": 1829.0
+  },
+  "17050": {
+    "wmo_id": "17050",
+    "name": "EDIRNE",
+    "icao": "",
+    "lat": 41.667,
+    "lon": 26.567,
+    "elev_m": 51.0
+  },
+  "17052": {
+    "wmo_id": "17052",
+    "name": "KIRKLARELI",
+    "icao": "",
+    "lat": 41.733,
+    "lon": 27.233,
+    "elev_m": 232.0
+  },
+  "17054": {
+    "wmo_id": "17054",
+    "name": "CORLU",
+    "icao": "LTBU",
+    "lat": 41.138,
+    "lon": 27.919,
+    "elev_m": 175.0
+  },
+  "17056": {
+    "wmo_id": "17056",
+    "name": "TEKIRDAG",
+    "icao": "",
+    "lat": 40.983,
+    "lon": 27.55,
+    "elev_m": 3.0
+  },
+  "17059": {
+    "wmo_id": "17059",
+    "name": "KUMKOY",
+    "icao": "",
+    "lat": 41.25,
+    "lon": 29.033,
+    "elev_m": 30.0
+  },
+  "17060": {
+    "wmo_id": "17060",
+    "name": "ATATURK",
+    "icao": "LTBA",
+    "lat": 40.977,
+    "lon": 28.821,
+    "elev_m": 49.7
+  },
+  "17061": {
+    "wmo_id": "17061",
+    "name": "SARIYER",
+    "icao": "",
+    "lat": 41.133,
+    "lon": 29.067,
+    "elev_m": 58.0
+  },
+  "17062": {
+    "wmo_id": "17062",
+    "name": "ISTANBUL/GOZTEPE",
+    "icao": "",
+    "lat": 40.9,
+    "lon": 29.15,
+    "elev_m": 33.0
+  },
+  "17063": {
+    "wmo_id": "17063",
+    "name": "SABIHA GOKCEN",
+    "icao": "LTFJ",
+    "lat": 40.899,
+    "lon": 29.309,
+    "elev_m": 95.1
+  },
+  "17064": {
+    "wmo_id": "17064",
+    "name": "ISTANBUL BOLGE (KARTAL)",
+    "icao": "",
+    "lat": 40.9,
+    "lon": 29.15,
+    "elev_m": 18.0
+  },
+  "17067": {
+    "wmo_id": "17067",
+    "name": "GOLCUK/DUMLUPINAR",
+    "icao": "",
+    "lat": 40.667,
+    "lon": 29.833,
+    "elev_m": 18.0
+  },
+  "17068": {
+    "wmo_id": "17068",
+    "name": "CENGIZTOPEL",
+    "icao": "",
+    "lat": 40.85,
+    "lon": 29.9,
+    "elev_m": 70.0
+  },
+  "17069": {
+    "wmo_id": "17069",
+    "name": "ADAPAZARI",
+    "icao": "",
+    "lat": 40.783,
+    "lon": 30.417,
+    "elev_m": 30.0
+  },
+  "17070": {
+    "wmo_id": "17070",
+    "name": "BOLU",
+    "icao": "",
+    "lat": 40.733,
+    "lon": 31.6,
+    "elev_m": 743.0
+  },
+  "17072": {
+    "wmo_id": "17072",
+    "name": "DUZCE",
+    "icao": "",
+    "lat": 40.833,
+    "lon": 31.167,
+    "elev_m": 146.0
+  },
+  "17074": {
+    "wmo_id": "17074",
+    "name": "KASTAMONU",
+    "icao": "LTAL",
+    "lat": 41.314,
+    "lon": 33.796,
+    "elev_m": 1100.0
+  },
+  "17078": {
+    "wmo_id": "17078",
+    "name": "KARABUK",
+    "icao": "",
+    "lat": 41.2,
+    "lon": 32.633,
+    "elev_m": 259.0
+  },
+  "17080": {
+    "wmo_id": "17080",
+    "name": "CANKIRI",
+    "icao": "",
+    "lat": 40.6,
+    "lon": 33.617,
+    "elev_m": 751.0
+  },
+  "17082": {
+    "wmo_id": "17082",
+    "name": "MERZIFON",
+    "icao": "LTAP",
+    "lat": 40.829,
+    "lon": 35.522,
+    "elev_m": 535.8
+  },
+  "17084": {
+    "wmo_id": "17084",
+    "name": "CORUM",
+    "icao": "",
+    "lat": 40.55,
+    "lon": 34.95,
+    "elev_m": 776.0
+  },
+  "17085": {
+    "wmo_id": "17085",
+    "name": "AMASYA",
+    "icao": "",
+    "lat": 40.65,
+    "lon": 35.85,
+    "elev_m": 412.0
+  },
+  "17086": {
+    "wmo_id": "17086",
+    "name": "TOKAT",
+    "icao": "LTAW",
+    "lat": 40.325,
+    "lon": 36.39,
+    "elev_m": 567.0
+  },
+  "17088": {
+    "wmo_id": "17088",
+    "name": "GUMUSHANE",
+    "icao": "",
+    "lat": 40.467,
+    "lon": 39.467,
+    "elev_m": 1219.0
+  },
+  "17089": {
+    "wmo_id": "17089",
+    "name": "BAYBURT",
+    "icao": "",
+    "lat": 40.25,
+    "lon": 40.233,
+    "elev_m": 1584.0
+  },
+  "17090": {
+    "wmo_id": "17090",
+    "name": "SIVAS",
+    "icao": "",
+    "lat": 39.75,
+    "lon": 37.017,
+    "elev_m": 1285.0
+  },
+  "17092": {
+    "wmo_id": "17092",
+    "name": "ERZINCAN",
+    "icao": "LTCD",
+    "lat": 39.71,
+    "lon": 39.527,
+    "elev_m": 1153.1
+  },
+  "17095": {
+    "wmo_id": "17095",
+    "name": "ERZURUM BOLGE",
+    "icao": "",
+    "lat": 39.9,
+    "lon": 41.283,
+    "elev_m": 1869.0
+  },
+  "17096": {
+    "wmo_id": "17096",
+    "name": "ERZURUM",
+    "icao": "LTCE",
+    "lat": 39.957,
+    "lon": 41.17,
+    "elev_m": 1756.6
+  },
+  "17098": {
+    "wmo_id": "17098",
+    "name": "KARS HARAKANI",
+    "icao": "LTCF",
+    "lat": 40.562,
+    "lon": 43.115,
+    "elev_m": 1795.0
+  },
+  "17099": {
+    "wmo_id": "17099",
+    "name": "AGRI AHMED I HANI",
+    "icao": "LTCO",
+    "lat": 39.65,
+    "lon": 43.033,
+    "elev_m": 1664.8
+  },
+  "17100": {
+    "wmo_id": "17100",
+    "name": "IGDIR",
+    "icao": "",
+    "lat": 39.917,
+    "lon": 44.05,
+    "elev_m": 858.0
+  },
+  "17110": {
+    "wmo_id": "17110",
+    "name": "GOKCEADA",
+    "icao": "",
+    "lat": 40.183,
+    "lon": 25.9,
+    "elev_m": 72.0
+  },
+  "17111": {
+    "wmo_id": "17111",
+    "name": "BOZCAADA",
+    "icao": "",
+    "lat": 39.833,
+    "lon": 26.067,
+    "elev_m": 30.0
+  },
+  "17112": {
+    "wmo_id": "17112",
+    "name": "CANAKKALE",
+    "icao": "LTBH",
+    "lat": 40.138,
+    "lon": 26.427,
+    "elev_m": 7.0
+  },
+  "17115": {
+    "wmo_id": "17115",
+    "name": "BANDIRMA",
+    "icao": "LTBG",
+    "lat": 40.318,
+    "lon": 27.978,
+    "elev_m": 51.8
+  },
+  "17116": {
+    "wmo_id": "17116",
+    "name": "BURSA",
+    "icao": "LTBE",
+    "lat": 40.183,
+    "lon": 29.067,
+    "elev_m": 100.0
+  },
+  "17117": {
+    "wmo_id": "17117",
+    "name": "KUTAHYA(TAFB)",
+    "icao": "LTBN",
+    "lat": 39.433,
+    "lon": 30.017,
+    "elev_m": 921.0
+  },
+  "17118": {
+    "wmo_id": "17118",
+    "name": "YENISEHIR",
+    "icao": "LTBR",
+    "lat": 40.255,
+    "lon": 29.563,
+    "elev_m": 232.9
+  },
+  "17119": {
+    "wmo_id": "17119",
+    "name": "YALOVA",
+    "icao": "LTBP",
+    "lat": 40.667,
+    "lon": 29.283,
+    "elev_m": 4.0
+  },
+  "17120": {
+    "wmo_id": "17120",
+    "name": "BILECIK",
+    "icao": "",
+    "lat": 40.15,
+    "lon": 29.967,
+    "elev_m": 539.0
+  },
+  "17124": {
+    "wmo_id": "17124",
+    "name": "ESKISEHIR",
+    "icao": "LTBI",
+    "lat": 39.784,
+    "lon": 30.582,
+    "elev_m": 786.7
+  },
+  "17127": {
+    "wmo_id": "17127",
+    "name": "AKINCI / MURTED",
+    "icao": "LTAE",
+    "lat": 40.079,
+    "lon": 32.566,
+    "elev_m": 843.4
+  },
+  "17128": {
+    "wmo_id": "17128",
+    "name": "ESENBOGA",
+    "icao": "LTAC",
+    "lat": 40.128,
+    "lon": 32.995,
+    "elev_m": 952.5
+  },
+  "17129": {
+    "wmo_id": "17129",
+    "name": "ETIMESGUT",
+    "icao": "LTAD",
+    "lat": 39.95,
+    "lon": 32.689,
+    "elev_m": 808.6
+  },
+  "17130": {
+    "wmo_id": "17130",
+    "name": "ANKARA/CENTRAL",
+    "icao": "",
+    "lat": 39.95,
+    "lon": 32.883,
+    "elev_m": 891.0
+  },
+  "17131": {
+    "wmo_id": "17131",
+    "name": "GUVERCINLIK",
+    "icao": "LTAB",
+    "lat": 39.935,
+    "lon": 32.741,
+    "elev_m": 821.1
+  },
+  "17135": {
+    "wmo_id": "17135",
+    "name": "KIRIKKALE",
+    "icao": "",
+    "lat": 39.85,
+    "lon": 33.517,
+    "elev_m": 748.0
+  },
+  "17140": {
+    "wmo_id": "17140",
+    "name": "YOZGAT",
+    "icao": "",
+    "lat": 39.817,
+    "lon": 34.8,
+    "elev_m": 1298.0
+  },
+  "17145": {
+    "wmo_id": "17145",
+    "name": "EDREMIT KORFEZ / BALIKESIR KOCA SEYIT",
+    "icao": "LTFD",
+    "lat": 39.555,
+    "lon": 27.014,
+    "elev_m": 15.2
+  },
+  "17150": {
+    "wmo_id": "17150",
+    "name": "BALIKESIR",
+    "icao": "LTBF",
+    "lat": 39.619,
+    "lon": 27.926,
+    "elev_m": 103.6
+  },
+  "17155": {
+    "wmo_id": "17155",
+    "name": "KUTAHYA",
+    "icao": "",
+    "lat": 39.417,
+    "lon": 29.967,
+    "elev_m": 969.0
+  },
+  "17160": {
+    "wmo_id": "17160",
+    "name": "KIRSEHIR",
+    "icao": "",
+    "lat": 39.15,
+    "lon": 34.167,
+    "elev_m": 1007.0
+  },
+  "17162": {
+    "wmo_id": "17162",
+    "name": "GEMEREK",
+    "icao": "",
+    "lat": 39.183,
+    "lon": 36.067,
+    "elev_m": 1171.0
+  },
+  "17165": {
+    "wmo_id": "17165",
+    "name": "TUNCELI",
+    "icao": "",
+    "lat": 39.117,
+    "lon": 39.55,
+    "elev_m": 981.0
+  },
+  "17170": {
+    "wmo_id": "17170",
+    "name": "VAN",
+    "icao": "LTCI",
+    "lat": 38.468,
+    "lon": 43.332,
+    "elev_m": 1670.3
+  },
+  "17175": {
+    "wmo_id": "17175",
+    "name": "AYVALIK",
+    "icao": "",
+    "lat": 39.3,
+    "lon": 26.7,
+    "elev_m": 4.0
+  },
+  "17180": {
+    "wmo_id": "17180",
+    "name": "DIKILI",
+    "icao": "",
+    "lat": 39.067,
+    "lon": 26.883,
+    "elev_m": 3.0
+  },
+  "17184": {
+    "wmo_id": "17184",
+    "name": "AKHISAR",
+    "icao": "LTBT",
+    "lat": 38.809,
+    "lon": 27.834,
+    "elev_m": 80.2
+  },
+  "17186": {
+    "wmo_id": "17186",
+    "name": "MANISA",
+    "icao": "",
+    "lat": 38.617,
+    "lon": 27.433,
+    "elev_m": 71.0
+  },
+  "17188": {
+    "wmo_id": "17188",
+    "name": "USAK",
+    "icao": "LTBO",
+    "lat": 38.681,
+    "lon": 29.472,
+    "elev_m": 883.0
+  },
+  "17189": {
+    "wmo_id": "17189",
+    "name": "AFYONKARAHISAR",
+    "icao": "",
+    "lat": 38.73,
+    "lon": 30.6,
+    "elev_m": 1012.0
+  },
+  "17190": {
+    "wmo_id": "17190",
+    "name": "AFYON",
+    "icao": "LTAH",
+    "lat": 38.726,
+    "lon": 30.601,
+    "elev_m": 1008.9
+  },
+  "17191": {
+    "wmo_id": "17191",
+    "name": "CIHANBEYLI",
+    "icao": "",
+    "lat": 38.65,
+    "lon": 32.95,
+    "elev_m": 969.0
+  },
+  "17192": {
+    "wmo_id": "17192",
+    "name": "AKSARAY",
+    "icao": "",
+    "lat": 38.383,
+    "lon": 34.05,
+    "elev_m": 961.0
+  },
+  "17193": {
+    "wmo_id": "17193",
+    "name": "NEVSEHIR",
+    "icao": "",
+    "lat": 38.617,
+    "lon": 34.7,
+    "elev_m": 1260.0
+  },
+  "17194": {
+    "wmo_id": "17194",
+    "name": "KAPADOKYA",
+    "icao": "LTAZ",
+    "lat": 38.772,
+    "lon": 34.535,
+    "elev_m": 944.9
+  },
+  "17195": {
+    "wmo_id": "17195",
+    "name": "ERKILET / KAYSERI",
+    "icao": "LTAU",
+    "lat": 38.77,
+    "lon": 35.495,
+    "elev_m": 1055.5
+  },
+  "17196": {
+    "wmo_id": "17196",
+    "name": "KAYSERI BOLGE",
+    "icao": "LTAM",
+    "lat": 38.683,
+    "lon": 35.483,
+    "elev_m": 1096.0
+  },
+  "17197": {
+    "wmo_id": "17197",
+    "name": "TULGA",
+    "icao": "LTAO",
+    "lat": 38.354,
+    "lon": 38.254,
+    "elev_m": 919.3
+  },
+  "17199": {
+    "wmo_id": "17199",
+    "name": "MALATYA/BOLGE",
+    "icao": "",
+    "lat": 38.35,
+    "lon": 38.317,
+    "elev_m": 948.0
+  },
+  "17200": {
+    "wmo_id": "17200",
+    "name": "ERHAC / MALATYA",
+    "icao": "LTAT",
+    "lat": 38.435,
+    "lon": 38.091,
+    "elev_m": 862.0
+  },
+  "17202": {
+    "wmo_id": "17202",
+    "name": "ELAZIG",
+    "icao": "LTCA",
+    "lat": 38.607,
+    "lon": 39.291,
+    "elev_m": 892.1
+  },
+  "17203": {
+    "wmo_id": "17203",
+    "name": "BINGOL",
+    "icao": "LTCU",
+    "lat": 38.867,
+    "lon": 40.5,
+    "elev_m": 1177.0
+  },
+  "17204": {
+    "wmo_id": "17204",
+    "name": "MUS",
+    "icao": "",
+    "lat": 38.733,
+    "lon": 41.517,
+    "elev_m": 1320.0
+  },
+  "17205": {
+    "wmo_id": "17205",
+    "name": "TATVAN",
+    "icao": "",
+    "lat": 38.483,
+    "lon": 42.3,
+    "elev_m": 1665.0
+  },
+  "17210": {
+    "wmo_id": "17210",
+    "name": "SIIRT",
+    "icao": "",
+    "lat": 37.917,
+    "lon": 41.95,
+    "elev_m": 896.0
+  },
+  "17218": {
+    "wmo_id": "17218",
+    "name": "CIGLI",
+    "icao": "LTBL",
+    "lat": 38.513,
+    "lon": 27.01,
+    "elev_m": 4.9
+  },
+  "17219": {
+    "wmo_id": "17219",
+    "name": "ADNAN MENDERES",
+    "icao": "LTBJ",
+    "lat": 38.292,
+    "lon": 27.157,
+    "elev_m": 125.6
+  },
+  "17220": {
+    "wmo_id": "17220",
+    "name": "IZMIR/GUZELYALI",
+    "icao": "",
+    "lat": 38.433,
+    "lon": 27.167,
+    "elev_m": 29.0
+  },
+  "17221": {
+    "wmo_id": "17221",
+    "name": "CESME",
+    "icao": "",
+    "lat": 38.3,
+    "lon": 26.3,
+    "elev_m": 5.0
+  },
+  "17232": {
+    "wmo_id": "17232",
+    "name": "KUSADASI",
+    "icao": "LTFB",
+    "lat": 37.867,
+    "lon": 27.25,
+    "elev_m": 22.0
+  },
+  "17234": {
+    "wmo_id": "17234",
+    "name": "AYDIN / CILDIR",
+    "icao": "LTBD",
+    "lat": 37.85,
+    "lon": 27.85,
+    "elev_m": 56.0
+  },
+  "17237": {
+    "wmo_id": "17237",
+    "name": "DENIZLI",
+    "icao": "",
+    "lat": 37.783,
+    "lon": 29.083,
+    "elev_m": 425.0
+  },
+  "17238": {
+    "wmo_id": "17238",
+    "name": "BURDUR",
+    "icao": "",
+    "lat": 37.667,
+    "lon": 30.333,
+    "elev_m": 967.0
+  },
+  "17239": {
+    "wmo_id": "17239",
+    "name": "AKSEHIR",
+    "icao": "",
+    "lat": 38.35,
+    "lon": 31.417,
+    "elev_m": 1002.0
+  },
+  "17240": {
+    "wmo_id": "17240",
+    "name": "ISPARTA",
+    "icao": "LTBM",
+    "lat": 37.785,
+    "lon": 30.582,
+    "elev_m": 990.6
+  },
+  "17241": {
+    "wmo_id": "17241",
+    "name": "SULEYMAN DEMIREL",
+    "icao": "LTFC",
+    "lat": 37.855,
+    "lon": 30.368,
+    "elev_m": 864.1
+  },
+  "17244": {
+    "wmo_id": "17244",
+    "name": "KONYA",
+    "icao": "LTAN",
+    "lat": 37.979,
+    "lon": 32.562,
+    "elev_m": 1030.5
+  },
+  "17246": {
+    "wmo_id": "17246",
+    "name": "KARAMAN",
+    "icao": "",
+    "lat": 37.2,
+    "lon": 33.217,
+    "elev_m": 1023.0
+  },
+  "17248": {
+    "wmo_id": "17248",
+    "name": "EREGLI/KONYA",
+    "icao": "",
+    "lat": 37.5,
+    "lon": 34.05,
+    "elev_m": 1044.0
+  },
+  "17250": {
+    "wmo_id": "17250",
+    "name": "NIGDE",
+    "icao": "",
+    "lat": 37.967,
+    "lon": 34.683,
+    "elev_m": 1210.0
+  },
+  "17255": {
+    "wmo_id": "17255",
+    "name": "KAHRAMANMARAS",
+    "icao": "LTCN",
+    "lat": 37.6,
+    "lon": 36.933,
+    "elev_m": 572.0
+  },
+  "17260": {
+    "wmo_id": "17260",
+    "name": "OGUZELI / GAZIANTEP",
+    "icao": "LTAJ",
+    "lat": 36.947,
+    "lon": 37.479,
+    "elev_m": 705.6
+  },
+  "17262": {
+    "wmo_id": "17262",
+    "name": "KILIS",
+    "icao": "",
+    "lat": 36.717,
+    "lon": 37.117,
+    "elev_m": 638.0
+  },
+  "17265": {
+    "wmo_id": "17265",
+    "name": "ADIYAMAN",
+    "icao": "LTCP",
+    "lat": 37.75,
+    "lon": 38.283,
+    "elev_m": 672.0
+  },
+  "17270": {
+    "wmo_id": "17270",
+    "name": "SANLIURFA",
+    "icao": "",
+    "lat": 37.133,
+    "lon": 38.767,
+    "elev_m": 549.0
+  },
+  "17271": {
+    "wmo_id": "17271",
+    "name": "GAP/SANLIURFA",
+    "icao": "LTCS",
+    "lat": 37.483,
+    "lon": 38.883,
+    "elev_m": 825.4
+  },
+  "17275": {
+    "wmo_id": "17275",
+    "name": "MARDIN",
+    "icao": "LTCR",
+    "lat": 37.3,
+    "lon": 40.733,
+    "elev_m": 1050.0
+  },
+  "17280": {
+    "wmo_id": "17280",
+    "name": "DIYARBAKIR",
+    "icao": "LTCC",
+    "lat": 37.894,
+    "lon": 40.201,
+    "elev_m": 686.1
+  },
+  "17282": {
+    "wmo_id": "17282",
+    "name": "BATMAN",
+    "icao": "LTCJ",
+    "lat": 37.929,
+    "lon": 41.117,
+    "elev_m": 555.3
+  },
+  "17285": {
+    "wmo_id": "17285",
+    "name": "HAKKARI",
+    "icao": "",
+    "lat": 37.567,
+    "lon": 43.767,
+    "elev_m": 1728.0
+  },
+  "17290": {
+    "wmo_id": "17290",
+    "name": "IMSIK",
+    "icao": "LTBV",
+    "lat": 37.14,
+    "lon": 27.67,
+    "elev_m": 61.6
+  },
+  "17291": {
+    "wmo_id": "17291",
+    "name": "MILAS BODRUM",
+    "icao": "LTFE",
+    "lat": 37.251,
+    "lon": 27.664,
+    "elev_m": 6.4
+  },
+  "17292": {
+    "wmo_id": "17292",
+    "name": "MUGLA",
+    "icao": "",
+    "lat": 37.217,
+    "lon": 28.367,
+    "elev_m": 646.0
+  },
+  "17295": {
+    "wmo_id": "17295",
+    "name": "DALAMAN",
+    "icao": "LTBS",
+    "lat": 36.713,
+    "lon": 28.793,
+    "elev_m": 6.1
+  },
+  "17296": {
+    "wmo_id": "17296",
+    "name": "FETHIYE",
+    "icao": "",
+    "lat": 36.617,
+    "lon": 29.117,
+    "elev_m": 3.0
+  },
+  "17297": {
+    "wmo_id": "17297",
+    "name": "DATCA",
+    "icao": "",
+    "lat": 36.7,
+    "lon": 27.667,
+    "elev_m": 28.0
+  },
+  "17298": {
+    "wmo_id": "17298",
+    "name": "MARMARIS",
+    "icao": "",
+    "lat": 36.85,
+    "lon": 28.267,
+    "elev_m": 16.0
+  },
+  "17300": {
+    "wmo_id": "17300",
+    "name": "ANTALYA",
+    "icao": "LTAI",
+    "lat": 36.899,
+    "lon": 30.8,
+    "elev_m": 53.9
+  },
+  "17302": {
+    "wmo_id": "17302",
+    "name": "ANTALYA-BOLGE",
+    "icao": "",
+    "lat": 36.867,
+    "lon": 30.7,
+    "elev_m": 47.0
+  },
+  "17310": {
+    "wmo_id": "17310",
+    "name": "ALANYA",
+    "icao": "",
+    "lat": 36.55,
+    "lon": 32.0,
+    "elev_m": 6.0
+  },
+  "17320": {
+    "wmo_id": "17320",
+    "name": "ANAMUR",
+    "icao": "",
+    "lat": 36.083,
+    "lon": 32.833,
+    "elev_m": 4.0
+  },
+  "17330": {
+    "wmo_id": "17330",
+    "name": "SILIFKE",
+    "icao": "",
+    "lat": 36.383,
+    "lon": 33.933,
+    "elev_m": 15.0
+  },
+  "17340": {
+    "wmo_id": "17340",
+    "name": "MERSIN",
+    "icao": "",
+    "lat": 36.8,
+    "lon": 34.633,
+    "elev_m": 3.0
+  },
+  "17350": {
+    "wmo_id": "17350",
+    "name": "INCIRLIK AB",
+    "icao": "LTAG",
+    "lat": 37.002,
+    "lon": 35.426,
+    "elev_m": 72.5
+  },
+  "17351": {
+    "wmo_id": "17351",
+    "name": "ADANA/BOLGE",
+    "icao": "",
+    "lat": 36.983,
+    "lon": 35.35,
+    "elev_m": 27.0
+  },
+  "17352": {
+    "wmo_id": "17352",
+    "name": "ADANA",
+    "icao": "LTAF",
+    "lat": 36.982,
+    "lon": 35.28,
+    "elev_m": 19.8
+  },
+  "17355": {
+    "wmo_id": "17355",
+    "name": "OSMANIYE",
+    "icao": "",
+    "lat": 37.1,
+    "lon": 36.25,
+    "elev_m": 94.0
+  },
+  "17370": {
+    "wmo_id": "17370",
+    "name": "ISKENDERUN",
+    "icao": "LTAK",
+    "lat": 36.573,
+    "lon": 36.154,
+    "elev_m": 7.6
+  },
+  "17372": {
+    "wmo_id": "17372",
+    "name": "HATAY-ANTAKYA",
+    "icao": "",
+    "lat": 36.2,
+    "lon": 36.167,
+    "elev_m": 100.0
+  },
+  "17375": {
+    "wmo_id": "17375",
+    "name": "FINIKE",
+    "icao": "",
+    "lat": 36.3,
+    "lon": 30.15,
+    "elev_m": 2.0
+  },
+  "17380": {
+    "wmo_id": "17380",
+    "name": "KAS",
+    "icao": "",
+    "lat": 36.2,
+    "lon": 29.65,
+    "elev_m": 153.0
+  }
+}

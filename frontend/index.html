@@ -1,0 +1,244 @@
+<!DOCTYPE html>
+<html lang="tr" data-mode="auto">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+  <meta name="theme-color" content="#162a45" id="meta-theme-color" />
+  <meta name="description" content="Türkiye'nin 81 ili ve 973 ilçesi için yüksek doğruluklu, sade hava durumu." />
+  <meta name="apple-mobile-web-app-capable" content="yes" />
+  <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent" />
+  <meta name="apple-mobile-web-app-title" content="Hava Durumu" />
+  <link rel="manifest" href="./manifest.webmanifest" />
+  <link rel="icon" type="image/png" sizes="192x192" href="./assets/icon-192.png" />
+  <link rel="apple-touch-icon" href="./assets/icon-192.png" />
+  <link rel="stylesheet" href="./assets/styles.css?v=6" />
+  <title>Hava Durumu — Türkiye İl ve İlçe Tahminleri</title>
+</head>
+<body data-sky="day-clear">
+  <div class="app-shell">
+    <!-- Üst Arama ve Konum Çubuğu -->
+    <header class="topbar">
+      <div class="search-wrap" id="search-wrap">
+        <svg class="search-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+          <circle cx="11" cy="11" r="7"></circle>
+          <line x1="20" y1="20" x2="16.2" y2="16.2"></line>
+        </svg>
+        <input
+          type="search"
+          id="search-input"
+          class="search-input"
+          placeholder="İl veya ilçe ara (örn. Kadıköy, İnegöl, Alanya)..."
+          autocomplete="off"
+          spellcheck="false"
+          aria-label="İl veya ilçe ara"
+        />
+        <button type="button" id="search-clear" class="icon-btn clear-btn hidden" aria-label="Aramayı temizle">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+            <line x1="18" y1="6" x2="6" y2="18"></line>
+            <line x1="6" y1="6" x2="18" y2="18"></line>
+          </svg>
+        </button>
+        <div id="search-dropdown" class="search-dropdown hidden" role="listbox"></div>
+      </div>
+
+      <div class="topbar-actions">
+        <button type="button" id="btn-browse" class="action-btn" title="81 İl ve 973 İlçe Listesi">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+            <line x1="4" y1="6" x2="20" y2="6"></line>
+            <line x1="4" y1="12" x2="20" y2="12"></line>
+            <line x1="4" y1="18" x2="14" y2="18"></line>
+          </svg>
+          <span>İl / İlçe Seç</span>
+        </button>
+        <button type="button" id="btn-gps" class="action-btn icon-only-mobile" title="Mevcut Konumumu Bul" aria-label="Konumumu Bul">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+            <circle cx="12" cy="12" r="3.5"></circle>
+            <path d="M12 2v3M12 19v3M2 12h3M19 12h3"></path>
+            <circle cx="12" cy="12" r="7.5"></circle>
+          </svg>
+          <span class="hide-xs">Konumum</span>
+        </button>
+      </div>
+    </header>
+
+    <!-- Kayıtlı / Son Bakılan Hızlı Konumlar -->
+    <nav id="quick-chips" class="quick-chips" aria-label="Hızlı Konumlar"></nav>
+
+    <!-- İlk Senkronizasyon / Yükleme Durumu -->
+    <section id="sync-banner" class="glass-card sync-banner hidden" aria-live="polite">
+      <div class="spinner"></div>
+      <div>
+        <h2 class="sync-title">Hava durumu verileri hazırlanıyor</h2>
+        <p id="sync-message" class="sync-desc">Küresel meteoroloji modellerinden güncel Türkiye verileri alınıyor...</p>
+      </div>
+    </section>
+
+    <!-- Ana Hava Durumu İçeriği -->
+    <main id="weather-main" class="weather-main hidden">
+      <!-- Merkez Özet Alanı -->
+      <section class="hero-section" aria-label="Anlık Hava Durumu">
+        <p id="loc-meta" class="loc-meta">Marmara • Rakım 10 m</p>
+        <h1 id="loc-title" class="loc-title">İstanbul</h1>
+
+        <div class="hero-temp-row">
+          <div id="hero-icon" class="hero-icon" aria-hidden="true"></div>
+          <div id="hero-temp" class="hero-temp">--°</div>
+        </div>
+
+        <p id="hero-condition" class="hero-condition">Açık</p>
+        <p id="hero-hl" class="hero-hl">Hissedilen --° &nbsp;•&nbsp; En Yüksek --° &nbsp; En Düşük --°</p>
+
+        <div class="summary-pill">
+          <p id="hero-summary">--</p>
+        </div>
+      </section>
+
+      <!-- Saatlik Tahmin Şeridi -->
+      <section class="glass-card section-card" aria-labelledby="hourly-heading">
+        <div class="section-header">
+          <h2 id="hourly-heading" class="section-title">Saatlik Tahmin</h2>
+        </div>
+        <div id="hourly-strip" class="hourly-strip"></div>
+      </section>
+
+      <!-- 10 Günlük Tahmin Listesi -->
+      <section class="glass-card section-card" aria-labelledby="daily-heading">
+        <div class="section-header">
+          <h2 id="daily-heading" class="section-title">10 Günlük Tahmin</h2>
+          <span class="section-hint">Detay için güne dokunun</span>
+        </div>
+        <div id="daily-list" class="daily-list"></div>
+      </section>
+
+      <!-- Temel Günlük Göstergeler (Sade 4 Kart) -->
+      <section class="metrics-grid" aria-label="Temel Detaylar">
+        <article class="glass-card metric-card">
+          <span class="metric-label">Yağış İhtimali</span>
+          <strong id="m-precip" class="metric-value">%0</strong>
+          <span id="m-precip-sub" class="metric-sub">Şu an yağış beklenmiyor</span>
+        </article>
+
+        <article class="glass-card metric-card">
+          <span class="metric-label">Rüzgar</span>
+          <strong id="m-wind" class="metric-value">0 km/sa</strong>
+          <span id="m-wind-sub" class="metric-sub">--</span>
+        </article>
+
+        <article class="glass-card metric-card">
+          <span class="metric-label">Nem</span>
+          <strong id="m-humidity" class="metric-value">%0</strong>
+          <span id="m-humidity-sub" class="metric-sub">Bağıl nem oranı</span>
+        </article>
+
+        <article class="glass-card metric-card">
+          <span class="metric-label">Güneş</span>
+          <strong id="m-sun" class="metric-value">--:--</strong>
+          <span id="m-sun-sub" class="metric-sub">Batış --:--</span>
+        </article>
+      </section>
+
+      <footer class="app-footer">
+        <p id="footer-info">ECMWF, ICON-EU, GFS ve METAR verileriyle harmanlandı</p>
+      </footer>
+    </main>
+  </div>
+
+  <!-- 81 İl ve 973 İlçe Seçici Penceresi -->
+  <div id="picker-modal" class="modal-backdrop hidden" role="dialog" aria-modal="true" aria-labelledby="picker-title">
+    <div class="modal-panel">
+      <div class="modal-header">
+        <div class="modal-title-group">
+          <button type="button" id="picker-back" class="icon-btn hidden" aria-label="İllere Dön">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+              <polyline points="15 18 9 12 15 6"></polyline>
+            </svg>
+          </button>
+          <h2 id="picker-title" class="modal-title">İl Seçin (81 İl)</h2>
+        </div>
+        <button type="button" id="picker-close" class="icon-btn" aria-label="Kapat">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+            <line x1="18" y1="6" x2="6" y2="18"></line>
+            <line x1="6" y1="6" x2="18" y2="18"></line>
+          </svg>
+        </button>
+      </div>
+      <div class="modal-filter-wrap">
+        <input type="search" id="picker-filter" class="modal-filter" placeholder="Listede filtrele..." autocomplete="off" />
+      </div>
+      <div id="picker-list" class="picker-list"></div>
+    </div>
+  </div>
+
+  <!-- Günlük Detay Penceresi -->
+  <div id="day-modal" class="modal-backdrop hidden" role="dialog" aria-modal="true" aria-labelledby="day-modal-title">
+    <div class="modal-panel day-modal-panel">
+      <div class="modal-header">
+        <div>
+          <p id="day-modal-loc" class="day-modal-loc">İstanbul</p>
+          <h2 id="day-modal-title" class="modal-title">7 Aralık Pazartesi</h2>
+        </div>
+        <button type="button" id="day-modal-close" class="icon-btn" aria-label="Kapat">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+            <line x1="18" y1="6" x2="6" y2="18"></line>
+            <line x1="6" y1="6" x2="18" y2="18"></line>
+          </svg>
+        </button>
+      </div>
+
+      <!-- 10 Gün Hızlı Geçiş Sekmeleri -->
+      <div id="day-tabs" class="day-tabs" role="tablist"></div>
+
+      <div class="day-modal-body">
+        <!-- Seçilen Günün Özeti -->
+        <div class="day-hero">
+          <div class="day-hero-main">
+            <div id="dm-icon" class="day-hero-icon"></div>
+            <div>
+              <div class="day-hero-temps">
+                <span id="dm-max" class="dm-max">--°</span>
+                <span class="dm-sep">/</span>
+                <span id="dm-min" class="dm-min">--°</span>
+              </div>
+              <p id="dm-cond" class="dm-cond">--</p>
+              <p id="dm-feels" class="dm-feels">Hissedilen --° / --°</p>
+            </div>
+          </div>
+          <p id="dm-summary" class="dm-summary">--</p>
+        </div>
+
+        <!-- Seçilen Günün Saatlik / Dilimlik Akışı -->
+        <div class="dm-section">
+          <h3 id="dm-slots-title" class="section-title">Gün İçi Saatlik Akış</h3>
+          <div id="dm-slots" class="hourly-strip dm-slots-strip"></div>
+        </div>
+
+        <!-- Seçilen Günün 4 Temel Göstergesi -->
+        <div class="dm-metrics-grid">
+          <div class="dm-metric">
+            <span class="metric-label">Yağış</span>
+            <strong id="dm-precip" class="dm-metric-val">--</strong>
+            <span id="dm-precip-sub" class="metric-sub">--</span>
+          </div>
+          <div class="dm-metric">
+            <span class="metric-label">Rüzgar</span>
+            <strong id="dm-wind" class="dm-metric-val">--</strong>
+            <span id="dm-wind-sub" class="metric-sub">--</span>
+          </div>
+          <div class="dm-metric">
+            <span class="metric-label">Nem ve Basınç</span>
+            <strong id="dm-hum" class="dm-metric-val">--</strong>
+            <span id="dm-hum-sub" class="metric-sub">--</span>
+          </div>
+          <div class="dm-metric">
+            <span class="metric-label">Güneş</span>
+            <strong id="dm-sun" class="dm-metric-val">--</strong>
+            <span id="dm-sun-sub" class="metric-sub">--</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <script src="./assets/app.js?v=6" defer></script>
+</body>
+</html>

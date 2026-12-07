@@ -1,0 +1,23 @@
+# Python & Sanal Ortam
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+*.pyo
+.pytest_cache/
+
+# Çalışma Zamanı Veritabanı ve Ağır GRIB2 Önbellekleri (CI içinde otomatik yönetilir)
+backend/data/forecasts.sqlite3*
+backend/data/raw_models_cache*.pkl
+backend/data/mos_state.json.gz
+backend/data/*.tmp*
+
+# Üretilen Statik Dağıtım Klasörü
+dist/
+.dist_staging/
+
+# İşletim Sistemi & Editör
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/

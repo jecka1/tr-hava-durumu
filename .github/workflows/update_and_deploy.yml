@@ -1,0 +1,108 @@
+name: Otomatik Hava Durumu Güncelleme ve Cloudflare Pages Yayını
+
+on:
+  schedule:
+    # Her 30 dakikada bir (:08 ve :38 geçe — METAR/SYNOP gözlemleri düştükten hemen sonra)
+    - cron: "8,38 * * * *"
+  push:
+    branches:
+      - main
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: tr-hava-update-deploy
+  cancel-in-progress: false
+
+jobs:
+  update-and-deploy:
+    name: 4 Model GRIB2 + METAR/SYNOP + MOS Harmanla & Yayınla
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+
+    steps:
+      - name: Depoyu indir
+        uses: actions/checkout@v4
+
+      - name: Python 3.12 ve paket önbelleğini hazırla
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+          cache: "pip"
+
+      - name: Bağımlılıkları yükle (ecCodes dahil)
+        run: |
+          python -m pip install --upgrade pip
+          python -m pip install -r requirements.txt
+          python -c "import eccodes; print('ecCodes C API version:', eccodes.codes_get_api_version())"
+
+      - name: Önceki model (GRIB2) ve 14 günlük MOS önbelleğini geri yükle
+        uses: actions/cache/restore@v4
+        with:
+          path: |
+            backend/data/raw_models_cache_v3.pkl
+            backend/data/mos_state.json.gz
+          key: tr-hava-engine-v1-${{ github.run_id }}
+          restore-keys: |
+            tr-hava-engine-v1-
+
+      - name: Önbellek silinmişse MOS hafızasını yedek daldan (mos-state) kurtar
+        run: |
+          if [ ! -f backend/data/mos_state.json.gz ]; then
+            if git fetch --depth=1 origin mos-state 2>/dev/null; then
+              git show FETCH_HEAD:mos_state.json.gz > backend/data/mos_state.json.gz
+              echo "14 günlük MOS öğrenme hafızası mos-state dalından geri yüklendi."
+            else
+              echo "İlk çalışma: mos_seed.json.gz başlangıç hafızası kullanılacak."
+            fi
+          fi
+
+      - name: 81 İl ve 973 İlçe tahminlerini üret ve doğrula
+        run: |
+          python -m backend.scripts.build_static_site --output dist
+
+      - name: Güncel model ve MOS önbelleğini kaydet
+        uses: actions/cache/save@v4
+        if: always()
+        with:
+          path: |
+            backend/data/raw_models_cache_v3.pkl
+            backend/data/mos_state.json.gz
+          key: tr-hava-engine-v1-${{ github.run_id }}
+
+      - name: 14 günlük MOS hafızasını geçmiş şişirmeden (tek yetim commit) yedekle
+        run: |
+          if [ -f backend/data/mos_state.json.gz ]; then
+            git config user.name "github-actions[bot]"
+            git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+            BLOB_SHA=$(git hash-object -w backend/data/mos_state.json.gz)
+            TREE_SHA=$(printf "100644 blob %s\tmos_state.json.gz\n" "$BLOB_SHA" | git mktree)
+            COMMIT_SHA=$(git commit-tree "$TREE_SHA" -m "Update rolling 14-day MOS station bias snapshot")
+            git push --force origin "$COMMIT_SHA:refs/heads/mos-state"
+          fi
+
+      - name: Cloudflare Pages üzerine yayınla
+        env:
+          CLOUDFLARE_API_TOKEN: ${{ secrets.CLOUDFLARE_API_TOKEN }}
+          CLOUDFLARE_ACCOUNT_ID: ${{ secrets.CLOUDFLARE_ACCOUNT_ID }}
+          CUSTOM_PROJECT_NAME: ${{ vars.CLOUDFLARE_PROJECT_NAME }}
+        run: |
+          if [ -z "$CLOUDFLARE_API_TOKEN" ] || [ -z "$CLOUDFLARE_ACCOUNT_ID" ]; then
+            echo "### Cloudflare Pages Anahtarları Henüz Tanımlanmadı" >> "$GITHUB_STEP_SUMMARY"
+            echo "Statik site paketi (\`dist/\` - 1.054 il/ilçe) başarıyla üretildi ancak yayın için GitHub deponuzun **Settings -> Secrets and variables -> Actions** bölümüne şu iki Secret'ı eklemeniz gerekiyor:" >> "$GITHUB_STEP_SUMMARY"
+            echo "- \`CLOUDFLARE_ACCOUNT_ID\`" >> "$GITHUB_STEP_SUMMARY"
+            echo "- \`CLOUDFLARE_API_TOKEN\`" >> "$GITHUB_STEP_SUMMARY"
+            exit 0
+          fi
+
+          RAW_NAME="${CUSTOM_PROJECT_NAME:-${GITHUB_REPOSITORY#*/}}"
+          CF_PROJECT=$(echo "$RAW_NAME" | tr '[:upper:]_' '[:lower:]-' | sed 's/[^a-z0-9-]/-/g' | sed 's/--*/-/g' | sed 's/^-//;s/-$//')
+          if [ -z "$CF_PROJECT" ]; then
+            CF_PROJECT="tr-hava-durumu"
+          fi
+          echo "Cloudflare Pages proje adı: $CF_PROJECT"
+
+          npx --yes wrangler@3 pages project create "$CF_PROJECT" --production-branch=main || true
+          npx --yes wrangler@3 pages deploy dist --project-name="$CF_PROJECT" --branch=main --commit-dirty=true
